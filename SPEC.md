@@ -1,11 +1,11 @@
 # The Independence File — Enforcement Layer Specification
 
-**Status:** DRAFT for review
-**Version:** 2026-10-15 — frozen for 10/21 review. Renamed 2026-12-06: The Independence Soul File → The Independence File (DREDF feedback); content otherwise unchanged. Terminology updated 2026-12-07: the system/agent is now called the Independence Agent (Dec 7 decision); content otherwise unchanged.
+**Status:** Settled — December 7, 2026
+**Version:** 2026-12-07 — settled version. Supersedes the 2026-10-15 freeze (10/21 review). Renamed 2026-12-06: The Independence Soul File → The Independence File (DREDF feedback). Terminology updated 2026-12-07: the system/agent is now called the Independence Agent. Seven of the eight pre-pilot decisions are settled in this version; the legal pre-mortem (item 7) remains open.
 **Companion to:** `Muse_Independence_SOUL.md` (the behavioral layer)
 **Rule of the architecture:** instruction shapes behavior; code guarantees it. Anything in SOUL.md that must *always* hold — no matter how the model is prompted — belongs here, enforced in the runtime.
 
-> Nothing in this spec is settled. Items marked **[OPEN]** need a decision before the pilot. Items marked **[PROPOSED]** are starting values for review.
+> Seven of the eight pre-pilot decisions are settled in this version (December 7, 2026). Items marked **[OPEN]** still need a decision before the pilot. Items marked **[PROPOSED]** are starting values for review.
 
 ---
 
@@ -179,7 +179,7 @@ When exploitation is **confirmed** and the person wants help reporting:
 
 ---
 
-## 15. Open decisions (pre-pilot)
+## 15. Pre-pilot decisions (seven of eight decided December 7, 2026)
 
 1. Verification methods and identity levels per site — **decided December 7, 2026, revised the same evening after research:** Level 2 PIN or biometric must unlock a device-bound credential (two-factor); voice match removed as a standalone method; Level 1 session expiry at least every 30 days; Level 3 kept as a safeguarding measure, not standards compliance.
 2. Amount thresholds for staff notification — **decided December 7, 2026:** $200; staff notified at $200 or more, person-only confirmation below.

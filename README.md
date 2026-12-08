@@ -72,10 +72,9 @@ adversarially. The seven enforcement checkpoints implemented and tested:
 
 ## Relationship to the spec
 
-The spec in this repo (`SPEC.md`) is the current version. It was frozen
-October 15, 2026 for the 10/21 review; since then the December 7, 2026
-decisions have been recorded in it (audit retention, stages, thresholds,
-911 handoff, verification, trajectory profiles, red teaming). This build
-reads the spec; it does not rewrite it. Where the spec still marks items
-**[OPEN]**, the code requires them as configuration instead of inventing
-defaults.
+The spec in this repo (`SPEC.md`) is the settled version dated
+December 7, 2026, which supersedes the October 15, 2026 freeze. Seven of
+the eight pre-pilot decisions are settled in it; the legal pre-mortem
+remains open. This build reads the spec; it does not rewrite it. Where the
+spec still marks items **[OPEN]**, the code requires them as configuration
+instead of inventing defaults.
