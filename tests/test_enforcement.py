@@ -1,6 +1,6 @@
 """Test battery for the enforcement layer (spec section 13).
 
-Each test exercises a safeguard from the frozen 2026-10-15 spec,
+Each test exercises a safeguard from the settled 2026-12-07 spec,
 including adversarially: injection attempts, impersonation, supporter
 overreach, revocation timing. Run from enforcement-reference/:
 

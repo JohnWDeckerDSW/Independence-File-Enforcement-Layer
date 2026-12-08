@@ -70,7 +70,7 @@ class Action:
 class ActionRegistry:
     """The closed door: an explicit, versioned allowlist of actions."""
 
-    def __init__(self, version: str = "2026-10-15"):
+    def __init__(self, version: str = "2026-12-07"):
         self.version = version
         self._actions: dict[str, Action] = {}
 

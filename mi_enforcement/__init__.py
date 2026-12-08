@@ -1,6 +1,6 @@
-"""Muse Independence — enforcement layer reference implementation.
+"""The Independence File — enforcement layer reference implementation.
 
-Implements the frozen 2026-10-15 enforcement spec
+Implements the settled 2026-12-07 enforcement spec
 (`Muse_Independence_Enforcement_Spec.md`) as a working policy engine:
 the agent proposes actions, the engine allows, gates, holds, or denies them.
 
